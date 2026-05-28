@@ -1,0 +1,20 @@
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.1
+scipy>=1.10
+statsmodels>=0.13
+matplotlib>=3.5
+seaborn>=0.11
+pyyaml>=6.0
+python-dateutil>=2.8
+tqdm>=4.64
+joblib>=1.2
+reportlab>=4.0
+
+# Optional LLM/local-model support.
+transformers>=4.40
+torch>=2.0
+
+# Optional OpenAI-compatible backends.
+openai>=1.0
+langchain-core>=0.1

@@ -1,0 +1,5 @@
+# Use the repository-level requirements file:
+#
+#   pip install -r ../requirements.txt
+#
+# This file is kept only for compatibility with older internal paths.

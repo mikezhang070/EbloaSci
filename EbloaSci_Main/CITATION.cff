@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "EbloaSci"
+message: "If you use this research-support forecasting pipeline, please cite the repository."
+type: software
+authors:
+  - name: "EbloaSci contributors"
+abstract: "A dedicated Ebola/BDBV public-health time-series forecasting chain with evidence collection, text-signal extraction, self-correction, risk calibration, and report generation."
+license: MIT
+repository-code: "https://github.com/your-org/ebloasci"
+keywords:
+  - time-series forecasting
+  - public health
+  - Ebola
+  - BDBV
+  - evidence-aware forecasting

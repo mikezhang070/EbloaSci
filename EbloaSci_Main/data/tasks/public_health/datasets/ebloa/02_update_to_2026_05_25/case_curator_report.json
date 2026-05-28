@@ -1,0 +1,25 @@
+{
+  "agent_name": "CaseCuratorAgent",
+  "input_path": "/root/offline/raw_ebloa_docs_updated",
+  "output_dir": "data/tasks/public_health/datasets/ebloa/02_update_to_2026_05_25",
+  "source_files": [
+    "/root/offline/raw_ebloa_docs_updated/BDBV Update/BDBV_Current_updated_to_2026-05-25.csv",
+    "/root/offline/raw_ebloa_docs_updated/BDBV Update/README_data_processing.md",
+    "/root/offline/raw_ebloa_docs_updated/BDBV Update/append_recent_updates.csv",
+    "/root/offline/raw_ebloa_docs_updated/BDBV Update/bdbv_raw_snapshots_and_reported_counts.csv",
+    "/root/offline/raw_ebloa_docs_updated/BDBV Update/bdbv_recent_reports_sources.csv",
+    "/root/offline/raw_ebloa_docs_updated/BDBV Update/bdbv_update_append_2026-05-18_to_2026-05-25.csv",
+    "/root/offline/raw_ebloa_docs_updated/BDBV Update/merged_timeseries_updated.csv",
+    "/root/offline/raw_ebloa_docs_updated/BDBV Update/raw_snapshots.csv",
+    "/root/offline/raw_ebloa_docs_updated/BDBV Update/source_records.csv"
+  ],
+  "raw_record_count": 116,
+  "daily_row_count": 32,
+  "data_path": "data/tasks/public_health/datasets/ebloa/02_update_to_2026_05_25/data.csv",
+  "task_config_path": "data/tasks/public_health/datasets/ebloa/02_update_to_2026_05_25/task_config.yaml",
+  "manifest_path": "data/tasks/public_health/datasets/ebloa/02_update_to_2026_05_25/sources_manifest.csv",
+  "dataset_prompt_path": "data/tasks/public_health/datasets/ebloa/02_update_to_2026_05_25/dataset_prompt.md",
+  "data_quality_flags_path": "data/tasks/public_health/datasets/ebloa/02_update_to_2026_05_25/data_quality_flags.csv",
+  "quality_flag_count": 3,
+  "warnings": []
+}

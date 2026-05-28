@@ -1,0 +1,11 @@
+date,day_index,new_cases,cumulative_cases,active_cases,deaths,intervention_index,mobility_index,contact_tracing_index,healthcare_strain_index,funeral_exposure_index,cross_border_mobility_index,location,source_note,is_imputed,population_total
+2025-11-01,0,0,0,0,0,0.05,0.78,0.10,0.15,0.35,0.70,Historical surveillance district,pre-outbreak baseline,False,900000
+2025-11-08,7,1,1,1,0,0.08,0.76,0.16,0.20,0.40,0.72,Historical surveillance district,index case under investigation,False,900000
+2025-11-15,14,3,4,4,1,0.18,0.72,0.28,0.34,0.48,0.70,Historical surveillance district,family cluster detected,False,900000
+2025-11-22,21,5,9,8,2,0.35,0.64,0.44,0.50,0.46,0.62,Historical surveillance district,response scale-up,False,900000
+2025-11-29,28,4,13,10,3,0.52,0.52,0.60,0.57,0.36,0.52,Historical surveillance district,contact tracing expanded,False,900000
+2025-12-06,35,2,15,10,5,0.68,0.42,0.76,0.52,0.25,0.44,Historical surveillance district,transmission slowing,False,900000
+2025-12-13,42,1,16,9,7,0.78,0.34,0.86,0.43,0.18,0.36,Historical surveillance district,sporadic late case,False,900000
+2025-12-20,49,0,16,7,9,0.84,0.30,0.90,0.35,0.12,0.32,Historical surveillance district,no new weekly cases,False,900000
+2025-12-27,56,0,16,5,11,0.86,0.29,0.92,0.30,0.10,0.30,Historical surveillance district,follow-up period,False,900000
+2026-01-03,63,0,16,3,13,0.88,0.28,0.94,0.24,0.08,0.28,Historical surveillance district,monitoring continues,False,900000

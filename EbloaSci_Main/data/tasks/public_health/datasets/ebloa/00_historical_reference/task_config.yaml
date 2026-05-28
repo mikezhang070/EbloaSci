@@ -1,0 +1,18 @@
+task:
+  agent_name: EbloaSci
+  task_domain: public_health
+  task_name: bdbv_historical_reference_forecasting
+  disease: "Ebola virus disease"
+  pathogen: "Ebolavirus"
+  disease_profile: ebloa
+  target_column: new_cases
+  date_column: date
+  region: "Historical surveillance district"
+  horizon: 30
+  lookback: 8
+  non_negative_target: true
+  risk_threshold: 3
+  data_path: data/tasks/public_health/datasets/ebloa/00_historical_reference/data.csv
+  dataset_prompt_path: data/tasks/public_health/datasets/ebloa/00_historical_reference/dataset_prompt.md
+  dataset_description: "EbloaSci historical surveillance table with sparse incident cases and public-health response covariates."
+  report_disclaimer: "Research support only. Not a substitute for clinical judgment, official surveillance, clinical triage, outbreak response, or public-health decision-making."

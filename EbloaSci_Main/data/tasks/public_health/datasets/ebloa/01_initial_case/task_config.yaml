@@ -1,0 +1,18 @@
+task:
+  agent_name: EbloaSci
+  task_domain: public_health
+  task_name: bdbv_initial_case_forecasting
+  disease: "Ebola virus disease"
+  pathogen: "Ebolavirus"
+  disease_profile: ebloa
+  target_column: new_cases
+  date_column: date
+  region: "North Kivu surveillance zone"
+  horizon: 30
+  lookback: 14
+  non_negative_target: true
+  risk_threshold: 5
+  data_path: data/tasks/public_health/datasets/ebloa/01_initial_case/data.csv
+  dataset_prompt_path: data/tasks/public_health/datasets/ebloa/01_initial_case/dataset_prompt.md
+  dataset_description: "EbloaSci outbreak surveillance table with incident cases, deaths, intervention, mobility, contact tracing, safe-burial, and healthcare-strain proxies."
+  report_disclaimer: "Research support only. Not a substitute for clinical judgment, official surveillance, clinical triage, outbreak response, or public-health decision-making."

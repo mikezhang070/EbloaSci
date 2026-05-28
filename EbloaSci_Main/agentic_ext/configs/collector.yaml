@@ -1,0 +1,4 @@
+collector:
+  mode: offline
+  allow_network: false
+  save_snapshots: true

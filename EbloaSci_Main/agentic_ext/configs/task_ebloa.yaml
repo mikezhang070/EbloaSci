@@ -1,0 +1,18 @@
+task:
+  agent_name: EbloaSci
+  task_domain: public_health
+  task_name: bdbv_update_2026_05_27_forecasting
+  disease: "Ebola virus disease"
+  pathogen: "Ebolavirus"
+  disease_profile: ebloa
+  target_column: new_cases
+  date_column: date
+  region: "DRC + Uganda aggregate"
+  horizon: 60
+  lookback: 14
+  non_negative_target: true
+  risk_threshold: 5
+  data_path: data/tasks/public_health/datasets/ebloa/03_update_to_2026_05_27/data.csv
+  dataset_prompt_path: data/tasks/public_health/datasets/ebloa/03_update_to_2026_05_27/dataset_prompt.md
+  dataset_description: "Latest EbloaSci BDBV model-ready update through 2026-05-27."
+  report_disclaimer: "Research support only. Not a substitute for clinical judgment, official surveillance, clinical triage, outbreak response, or public-health decision-making."
